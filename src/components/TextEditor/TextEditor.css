@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+
+.ql-editor {
+  color: black;
+}
+
+.quill > .ql-toolbar {
+  border-radius: 8px 8px 0 0;
+}
+.quill > .ql-container {
+  font-size: inherit;
+  border-radius: 0 0 8px 8px;
+}
+
+.ql-editor {
+  min-height: 200px !important;
+  max-height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  overflow-y: scroll;
+  overflow-x: scroll;
+}
+
+.ql-picker.ql-font {
+  .ql-picker-item {
+    font-size: 0;
+    &:before {
+      content: attr(data-value) !important;
+      font-size: 14px;
+    }
+  }
+}
+
+.ql-picker.ql-font {
+  .ql-active {
+    &:before {
+      content: attr(data-value) !important;
+      font-size: 14px;
+    }
+  }
+}
+
+.ql-picker.ql-font .ql-picker-label[data-value='Inter']::before,
+.ql-picker.ql-font .ql-picker-item[data-value='Inter']::before {
+  font-family: 'Inter', sans-serif;
+  content: 'Inter' !important;
+}
+
+.ql-picker.ql-font .ql-picker-label[data-value='Hind-Siliguri']::before,
+.ql-picker.ql-font .ql-picker-item[data-value='Hind-Siliguri']::before {
+  font-family: 'Hind Siliguri', sans-serif;
+  content: 'Hind-Siliguri' !important;
+}
+
+.ql-font-Inter {
+  font-family: 'Inter', sans-serif;
+}
+.ql-font-Hind-Siliguri {
+  font-family: 'Hind Siliguri', sans-serif;
+}

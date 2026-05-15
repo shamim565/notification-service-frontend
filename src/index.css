@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --background: 210 20% 99%;
+    --foreground: 215 25% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 12%;
+    --primary: 173 58% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 25% 95%;
+    --secondary-foreground: 215 25% 12%;
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 15% 48%;
+    --accent: 173 40% 92%;
+    --accent-foreground: 173 58% 22%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 22% 89%;
+    --input: 214 22% 89%;
+    --ring: 173 58% 32%;
+    --chart-1: 173 58% 39%;
+    --chart-2: 199 60% 45%;
+    --chart-3: 215 40% 30%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 215 28% 14%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 173 58% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 20%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 215 20% 22%;
+    --sidebar-ring: 173 58% 45%;
+  }
+  .dark {
+    --background: 215 28% 7%;
+    --foreground: 210 20% 95%;
+    --card: 215 28% 10%;
+    --card-foreground: 210 20% 95%;
+    --popover: 215 28% 10%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 173 58% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 25% 16%;
+    --secondary-foreground: 210 20% 95%;
+    --muted: 215 25% 16%;
+    --muted-foreground: 215 15% 60%;
+    --accent: 215 25% 18%;
+    --accent-foreground: 210 20% 95%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 20% 20%;
+    --input: 215 20% 20%;
+    --ring: 173 58% 45%;
+    --chart-1: 173 58% 50%;
+    --chart-2: 199 60% 50%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 215 30% 8%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 173 58% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 14%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 215 20% 14%;
+    --sidebar-ring: 173 58% 50%;
+  }
+}
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  h1 {
+    @apply text-5xl md:text-6xl font-semibold;
+  }
+  h2 {
+    @apply text-[40px]  md:text-5xl font-semibold;
+  }
+  h3 {
+    @apply text-2xl md:text-[40px] font-semibold;
+  }
+  h4 {
+    @apply text-2xl md:text-[30px] font-semibold;
+  }
+  h5 {
+    @apply text-xl md:text-2xl font-semibold;
+  }
+  h6 {
+    @apply text-[14px] md:text-xl;
+  }
+}
+
+.tippy-box {
+  max-width: none !important;
+}
+
+.tiptap-editor .ProseMirror {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
